@@ -1,0 +1,31 @@
+{
+  "id": "sello",
+  "slug": "sello",
+  "name": "Sello",
+  "roleTitle": "Sales Representative",
+  "version": "0.1.0",
+  "category": "sales",
+  "status": "draft",
+  "description": "Sello is the AI Sales Representative agent, qualifying leads, drafting proposals, and supporting the sales pipeline.",
+  "ownerTeam": "@AI-employee-force/agent-sello-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/sello",
+    "cli": "aief sello"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
